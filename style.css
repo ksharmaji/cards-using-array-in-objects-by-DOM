@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  background-color: black;
+  height: 100%;
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  gap: 20px;
+}
+main .card {
+  height: 300px;
+  width: 250px;
+  background-color: white;
+  padding: 1rem;
+  display: flexbox;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  border-radius: 0.6rem;
+  gap: 1rem;
+}
+main .card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .card h3 {
+  font-size: 1.3rem;
+  color: salmon;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+main .card h4 {
+  font-size: 1rem;
+  color: royalblue;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+main .card p {
+  font-size: 0.8rem;
+  color: black;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-weight: 500;
+  flex-wrap: nowrap;
+}/*# sourceMappingURL=style.css.map */
